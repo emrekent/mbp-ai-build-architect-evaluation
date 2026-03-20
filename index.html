@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>MBP AI Ecosystem — Architect's Evaluation</title>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300&display=swap" rel="stylesheet">
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -25,16 +25,16 @@
     --bad-dim: rgba(224,90,90,0.12);
   }
 
-  html { font-size: 13px; }
+  html { font-size: 15px; }
 
   body {
     background: var(--bg);
     color: var(--text);
-    font-family: 'DM Sans', sans-serif;
-    font-weight: 300;
-    line-height: 1.55;
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    line-height: 1.65;
     padding: 40px 48px 56px;
-    max-width: 1080px;
+    max-width: 1100px;
     margin: 0 auto;
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
@@ -57,25 +57,25 @@
   }
   .doc-label {
     font-family: 'DM Mono', monospace;
-    font-size: 10px;
+    font-size: 12px;
     letter-spacing: 0.14em;
     text-transform: uppercase;
     color: var(--teal);
     margin-bottom: 6px;
   }
   .doc-title {
-    font-family: 'Syne', sans-serif;
-    font-size: 22px;
+    font-family: 'Inter', sans-serif;
+    font-size: 26px;
     font-weight: 800;
     letter-spacing: -0.02em;
     color: var(--text);
     line-height: 1.2;
   }
   .doc-subtitle {
-    font-size: 12.5px;
+    font-size: 15px;
     color: var(--muted);
     margin-top: 4px;
-    font-weight: 300;
+    font-weight: 400;
   }
   .header-badge {
     display: flex;
@@ -84,20 +84,20 @@
     gap: 6px;
   }
   .architect-name {
-    font-family: 'Syne', sans-serif;
-    font-size: 13px;
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
     font-weight: 700;
     color: var(--text);
     text-align: right;
   }
   .architect-title {
-    font-size: 11px;
+    font-size: 13px;
     color: var(--muted);
     text-align: right;
   }
   .badge-teal {
     font-family: 'DM Mono', monospace;
-    font-size: 9.5px;
+    font-size: 11px;
     letter-spacing: 0.1em;
     text-transform: uppercase;
     background: var(--teal-dim);
@@ -110,11 +110,11 @@
   /* ── SECTION LABEL ── */
   .section-label {
     font-family: 'DM Mono', monospace;
-    font-size: 9.5px;
+    font-size: 11px;
     letter-spacing: 0.16em;
     text-transform: uppercase;
     color: var(--muted);
-    margin-bottom: 10px;
+    margin-bottom: 12px;
     display: flex;
     align-items: center;
     gap: 8px;
@@ -154,19 +154,19 @@
   .score-card.s8::before { width: 80%; }
   .score-card.s9::before { width: 90%; }
   .score-num {
-    font-family: 'Syne', sans-serif;
-    font-size: 26px;
+    font-family: 'Inter', sans-serif;
+    font-size: 32px;
     font-weight: 800;
     color: var(--teal);
     line-height: 1;
-    margin-bottom: 6px;
+    margin-bottom: 8px;
   }
   .score-card.s6 .score-num { color: var(--warn); }
   .score-crit {
-    font-size: 10.5px;
+    font-size: 13px;
     font-weight: 500;
     color: var(--text);
-    line-height: 1.3;
+    line-height: 1.4;
   }
 
   /* ── TWO-COL LAYOUT ── */
@@ -185,12 +185,12 @@
     padding: 16px;
   }
   .card-title {
-    font-family: 'Syne', sans-serif;
-    font-size: 11px;
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
     font-weight: 700;
     letter-spacing: 0.06em;
     text-transform: uppercase;
-    margin-bottom: 12px;
+    margin-bottom: 14px;
   }
   .card-title.good { color: var(--teal); }
   .card-title.bad { color: var(--bad); }
@@ -219,48 +219,48 @@
   }
   .icon-good { background: var(--teal-dim); color: var(--teal); border: 1px solid var(--teal-mid); }
   .icon-bad  { background: var(--bad-dim);  color: var(--bad);  border: 1px solid rgba(224,90,90,0.35); }
-  .eval-text { font-size: 11.5px; line-height: 1.5; }
-  .eval-text strong { font-weight: 500; color: var(--text); }
+  .eval-text { font-size: 14px; line-height: 1.65; }
+  .eval-text strong { font-weight: 600; color: var(--text); }
   .eval-text span { color: var(--muted); }
 
   /* ── RECOMMENDATIONS TABLE ── */
   .rec-table {
     width: 100%;
     border-collapse: collapse;
-    font-size: 11.5px;
+    font-size: 14px;
   }
   .rec-table th {
     font-family: 'DM Mono', monospace;
-    font-size: 9px;
+    font-size: 11px;
     letter-spacing: 0.12em;
     text-transform: uppercase;
     color: var(--muted);
     text-align: left;
-    padding: 0 12px 8px 0;
+    padding: 0 12px 10px 0;
     border-bottom: 1px solid var(--border);
     font-weight: 400;
   }
   .rec-table td {
-    padding: 9px 12px 9px 0;
+    padding: 11px 12px 11px 0;
     border-bottom: 1px solid var(--border);
     vertical-align: top;
-    line-height: 1.45;
+    line-height: 1.6;
   }
   .rec-table tr:last-child td { border-bottom: none; }
   .rec-table .pri {
     font-family: 'DM Mono', monospace;
-    font-size: 9.5px;
+    font-size: 11px;
     letter-spacing: 0.08em;
     text-transform: uppercase;
-    padding: 2px 7px;
+    padding: 3px 8px;
     border-radius: 2px;
     white-space: nowrap;
   }
   .pri.critical { background: var(--bad-dim); color: var(--bad); border: 1px solid rgba(224,90,90,0.3); }
   .pri.high     { background: var(--warn-dim); color: var(--warn); border: 1px solid rgba(232,168,56,0.3); }
   .pri.medium   { background: var(--teal-dim); color: var(--teal); border: 1px solid var(--teal-mid); }
-  .rec-title { font-weight: 500; color: var(--text); display: block; margin-bottom: 2px; }
-  .rec-desc  { color: var(--muted); font-size: 11px; }
+  .rec-title { font-weight: 600; color: var(--text); display: block; margin-bottom: 3px; }
+  .rec-desc  { color: var(--muted); font-size: 13px; }
 
   /* ── OVERALL BAR ── */
   .verdict-row {
@@ -276,7 +276,7 @@
   }
   .verdict-label {
     font-family: 'DM Mono', monospace;
-    font-size: 9.5px;
+    font-size: 11px;
     letter-spacing: 0.12em;
     text-transform: uppercase;
     color: var(--muted);
@@ -295,9 +295,9 @@
     border-radius: 2px;
   }
   .verdict-score {
-    font-family: 'Syne', sans-serif;
+    font-family: 'Inter', sans-serif;
     font-weight: 800;
-    font-size: 18px;
+    font-size: 22px;
     color: var(--teal);
   }
 
@@ -312,7 +312,7 @@
   }
   .footer-left {
     font-family: 'DM Mono', monospace;
-    font-size: 9.5px;
+    font-size: 11px;
     color: var(--muted);
     letter-spacing: 0.08em;
   }
@@ -322,16 +322,16 @@
     gap: 16px;
   }
   .flowkit-mark {
-    font-family: 'Syne', sans-serif;
-    font-size: 11px;
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
     font-weight: 700;
     color: var(--teal);
     letter-spacing: 0.05em;
   }
   .footer-note {
-    font-size: 10px;
+    font-size: 12px;
     color: var(--muted);
-    font-weight: 300;
+    font-weight: 400;
   }
 </style>
 </head>
